@@ -1,0 +1,98 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+.contenedor{max-width:1200px;margin:0 auto;padding:1rem}
+
+
+.seccion-hero .contenedor{max-width:1400px;margin:0;padding-left:24px;padding-right:1rem}
+
+/* Color palette */
+:root{--olive:#A3A656;--olive-dark:#384001;--accent:#FFEFDF;--bg:#F2F6F6;--dark:#222;--placeholder:#9E9A9A}
+
+
+body{font-family:Inter, system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.4;color:var(--dark);background:#fff}
+
+/* Encabezado */
+.encabezado{background:var(--olive);height:70px;padding:0 0}
+.encabezado .contenedor{display:flex;align-items:center;justify-content:center;gap:2.4rem}
+.encabezado .interior-encabezado{width:100%;max-width:1200px;display:flex;justify-content:space-between;align-items:center}
+.nav-principal{display:flex;align-items:center}
+.nav-principal a{margin-left:1.4rem;color:#000;text-decoration:none;font-weight:400;font-size:16px;text-transform:uppercase;font-family:Inter}
+.nav-principal a:hover{color:#FFFF00}
+.acciones-encabezado{display:flex;align-items:center;gap:1.4rem}
+.acciones-encabezado .cuenta{display:inline-flex;align-items:center;gap:.8rem;font-size:16px;color:#000;text-decoration:none;font-family:Inter}
+.acciones-encabezado .cuenta a{display:inline-block}
+.acciones-encabezado .cuenta a{color:var(--olive-dark);text-decoration:none}
+.acciones-encabezado .cuenta a:hover{color:#FFFF00}
+.acciones-encabezado .cuenta .logo-cuenta{height:32px}
+.acciones-encabezado .idioma img{height:14px;margin-left:.4rem}
+
+/* Hero */
+.seccion-hero{position:relative}
+.fondo-hero{background-image:url('../images/main.png');background-size:cover;background-position:center;min-height:560px;display:flex;align-items:center;padding:0}
+.interior-hero{display:flex;gap:2rem;align-items:center}
+.texto-hero{flex:1;padding:0 1rem}
+.texto-hero h1{font-family:Romanesco, serif;font-size:96px;color:#000;margin:0;font-weight:400}
+.texto-hero .principal{font-family:Inter;font-weight:600;font-size:32px;color:#111;margin-top:12px}
+.titulo2{font-family:Inter;font-weight:600;font-size:32px}
+.texto-hero-izquierda{padding-left:120px;text-align:left;max-width:700px}
+.imagen-hero img{max-width:420px;width:100%;height:auto}
+
+/* Barra de reservas */
+.barra-reservas{background:var(--bg);padding:18px 0;border-top:0;display:flex;align-items:center;width:100%;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.barra-reservas .contenedor{display:flex;gap:60px;align-items:center;justify-content:center;padding:12px 1rem;max-width:1100px;margin:0 auto}
+.barra-reservas label{font-size:16px;color:#000;font-family:Inter;text-transform:uppercase;margin:0 8px}
+.barra-reservas input{padding:12px 22px;border-radius:28px;border:1px solid #e6e6e6;min-width:220px;background:#fff;color:var(--dark)}
+.barra-reservas input::placeholder{color:var(--placeholder)}
+
+/* Buttons (BOTONES) */
+.boton{display:inline-block;padding:.6rem 1rem;border-radius:35px;border:none;background:var(--olive);color:#fff;text-decoration:none;font-weight:700;font-family:Inter;font-size:16px;text-transform:uppercase}
+.boton.pequeno{padding:.4rem .8rem;border-radius:35px;background:var(--olive);font-weight:700}
+.boton:hover{background:var(--olive-dark);color:#fff}
+
+/* Rejilla de servicios */
+.rejilla{display:grid;grid-template-columns:repeat(3,1fr);gap:64px;padding-top:60px;padding-bottom:60px}
+.tarjeta{background:#fff;border-radius:15px;padding:0;overflow:hidden;display:flex;flex-direction:column;min-height:420px}
+.tarjeta .tarjeta-cabeza{background:var(--olive);color:#fff;padding:18px;border-radius:15px 15px 0 0;text-align:center;font-weight:600;font-size:32px;font-family:Inter}
+.tarjeta img{width:100%;height:200px;object-fit:cover;margin:0}
+.tarjeta-descripcion{padding:.8rem;color:#666;font-size:14px;font-family:Inter}
+.tarjeta-precio{font-family:Inter;font-weight:600;font-size:32px;color:var(--dark)}
+.tarjeta-meta{display:flex;align-items:center;justify-content:space-between;padding:1rem;margin-top:auto}
+
+/* Planes / membresías */
+.planes{background:var(--bg);height:770px;padding:0;display:flex;align-items:center}
+.planes h2{text-align:center;margin-bottom:20px;font-family:Inter;font-weight:600;font-size:32px}
+.fila-membresia{display:flex;gap:2rem;justify-content:space-between;padding-top:30px}
+.miembro{background:transparent;text-align:center;padding:1rem}
+.icono-miembro{width:255px;height:255px;border-radius:50%;border:12px solid var(--olive-dark);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;background:#fff}
+.icono-miembro img{max-width:110px}
+.miembro h3{margin-bottom:.8rem;font-weight:600;font-size:32px}
+.miembro ul{list-style:disc;margin-top:.8rem;text-align:left;display:inline-block;font-family:Inter;font-size:16px}
+
+/* Contacto eliminado - asegurar que no quede nada */
+.contacto{display:none}
+
+/* Footer */
+.pie-sitio{background:var(--olive-dark);color:#fff;padding:0;margin-top:0;padding-left:0;height:97px}
+.pie-sitio .contenedor{display:flex;align-items:center;justify-content:center;padding-left:0;padding-right:0}
+.pie-sitio .interior-pie{width:100%;max-width:1200px;display:flex;justify-content:space-between;align-items:center;padding:0;height:97px}
+.pie-sitio .interior-pie > *{align-self:center}
+.pie-sitio .pie-izquierda{display:flex;align-items:center;gap:32px;margin-right:0}
+.pie-sitio .pie-izquierda a{flex:0 0 auto;text-align:center;color:var(--olive);text-decoration:none;font-family:Inter;font-size:14px;text-transform:uppercase;padding:0}
+.pie-sitio .pie-sep{display:none}
+.pie-sitio .pie-derecha{display:flex;align-items:center;gap:20px;margin-left:0}
+.pie-sitio .pie-derecha img{height:24px}
+.pie-sitio .pie-derecha span{color:var(--olive);font-family:Inter;font-size:14px;text-transform:uppercase;margin-right:8px}
+
+@media(max-width:980px){
+  .interior-hero{flex-direction:column}
+  .rejilla{grid-template-columns:1fr;gap:2rem;padding-top:40px;padding-bottom:40px}
+  .fila-membresia{flex-direction:column;align-items:center}
+  .contacto{display:none}
+  .pie-sitio .pie-derecha{margin-left:0}
+}
+
+/* Small overrides */
+::placeholder{color:var(--placeholder)}
+.nav-principal a:hover{color:#FFFF00}
+.pie-sitio a:hover{color:#FFFF00}
+.boton.pequeno:hover{background:#384001}
